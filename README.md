@@ -1,4 +1,4 @@
-# Saucedemo Playwright Tests (TypeScript)
+# pavolsviantek-moxymind Playwright Tests (TypeScript)
 
 A comprehensive automated UI test suite for [saucedemo.com](https://www.saucedemo.com/) using Playwright and TypeScript with Page Object Model architecture.
 
