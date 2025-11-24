@@ -86,7 +86,7 @@ test("Order checkout", async ({ page }) => {
     await checkoutPage.validateCheckoutPageDetails(CartBadgeCounts.TWO_ITEMS);
 
     // Fill out credentials
-    await checkoutPage.fillCheckoutForm(CheckoutUsers.defaultUser);
+    await checkoutPage.fillCheckoutForm(CheckoutUsers.testUser);
 
     // Continue with the order to the next step - Checkout Overview Page
     await checkoutPage.continueCheckout();
@@ -111,7 +111,7 @@ test("Order checkout", async ({ page }) => {
     await checkoutPage.validateCheckoutPageDetails(CartBadgeCounts.TWO_ITEMS);
 
     // Fill out credentials
-    await checkoutPage.fillCheckoutForm(CheckoutUsers.defaultUser);
+    await checkoutPage.fillCheckoutForm(CheckoutUsers.testUser);
 
     // Continue with the order to the next step - Checkout Overview Page
     await checkoutPage.continueCheckout();

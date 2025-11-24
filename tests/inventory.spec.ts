@@ -41,7 +41,7 @@ test("Add and remove item, validate item details", async ({ page }) => {
     await inventoryPage.navigateBackToInventoryPage();
 
     // Validate values on inventory page
-    await inventoryPage.validateInventoryPageDetails(CartBadgeCounts.ONE_ITEM);
+    await inventoryPage.validateInventoryPageDetails(CartBadgeCounts.EMPTY);
 
     // Get item and click on it
     await inventoryPage.selectItem(ItemCards.bikeLight.itemName);
